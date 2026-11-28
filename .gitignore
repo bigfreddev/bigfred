@@ -45,3 +45,21 @@ Thumbs.db
 **/*.backup*
 **/*.before-*
 **/*.bak*
+
+# Local development backups
+/backups/
+**/*.pre-next-image
+
+# Temporary frontend repair scripts
+/frontend/fix-*.ps1
+/frontend/update-dhysem-story.ps1
+
+# Inspection and diagnostic files
+/frontend/eslint-report.json
+/frontend/product-card-css-extract.txt
+/frontend/product-grid-inspection.txt
+
+# Local design archives
+/frontend/dhysem-ui-source.zip
+/product-images-contact-sheet.jpg
+/product-images-review.zip
